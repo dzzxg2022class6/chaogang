@@ -1,0 +1,15 @@
+{
+  "name": "chaogang",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "超纲 · 嘴替训练器 — 一个零依赖的浏览器小游戏：三个局、十五道题，测测你的嘴替参数。",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test tests/engine.test.mjs",
+    "start": "node server.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

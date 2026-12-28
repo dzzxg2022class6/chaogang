@@ -1,0 +1,11 @@
+{
+  "name": "超纲 · 嘴替训练器",
+  "short_name": "超纲",
+  "description": "AI 能替你答对所有问题，除了真正在乎你的人。三个局，十五道题，测测你的嘴替参数。",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#F1EFE8",
+  "theme_color": "#F1EFE8",
+  "lang": "zh-CN",
+  "icons": [{ "src": "./favicon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}
