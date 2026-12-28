@@ -162,7 +162,7 @@ chaogang/
 - [x] 三个局 + 15 道题 + 4 种结果原型 + 全路径测试
 - [x] 1080×1440 分享海报；文案复制
 - [x] 移动端适配、键盘操作、reduced-motion
-- [ ] 上线公开 demo，补 GitHub 仓库链接
+- [x] 上线公开 demo（GitHub Pages：https://dzzxg2022class6.github.io/chaogang/ ），补 GitHub 仓库链接
 - [ ] 第 4 个局：**「相亲 · 第一次见面局」**（暂定）
 - [ ] 文案/题目分享：把自己的选项结果变成一张“嘴替档案”
 - [ ] 英文化（EN）与日文版？先看海外访问数据
