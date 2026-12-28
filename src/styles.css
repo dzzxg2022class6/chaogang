@@ -223,13 +223,14 @@ a{color:inherit}
 /* modal */
 .modal{position:fixed;inset:0;z-index:50;display:none;align-items:center;justify-content:center;padding:18px;background:rgba(18,18,18,.72);backdrop-filter:blur(4px)}
 .modal.open{display:flex}
-.modal-card{width:min(920px,100%);max-height:94vh;overflow:auto;background:var(--paper);border:2px solid var(--ink);padding:18px;display:grid;grid-template-columns:minmax(0,1fr) 240px;gap:20px;align-items:start;animation:rise .22s ease both}
-.modal-poster{width:100%;display:block;border:1.5px solid var(--ink);background:var(--white)}
+.modal-card{position:relative;width:min(920px,100%);max-height:94vh;overflow:auto;background:var(--paper);border:2px solid var(--ink);padding:18px;display:grid;grid-template-columns:minmax(0,1fr) 240px;gap:20px;align-items:start;animation:rise .22s ease both}
+.modal-poster{width:auto;max-width:100%;max-height:calc(94vh - 44px);height:auto;display:block;margin:0 auto;border:1.5px solid var(--ink);background:var(--white)}
+.modal-side{padding-top:36px}
 .modal-side h3{font-size:22px;font-weight:900;letter-spacing:-.02em;margin:0 0 8px}
 .modal-side p{font-size:12px;line-height:1.7;color:var(--mid);margin:0 0 14px}
 .modal-side .stack{display:flex;flex-direction:column;gap:9px}
 .modal-side .btn{width:100%;padding:12px 12px;font-size:14px}
-.modal-close{position:sticky;top:0;float:right;background:var(--ink);color:var(--white);border:0;width:34px;height:34px;font-size:18px;font-weight:900;line-height:1;z-index:2}
+.modal-close{position:absolute;top:12px;right:12px;background:var(--ink);color:var(--white);border:0;width:34px;height:34px;font-size:18px;font-weight:900;line-height:1;z-index:2}
 
 /* footer & toast */
 .site-foot{border-top:2px solid var(--ink);margin-top:8px;padding:20px 0 30px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:11px;line-height:1.7;font-weight:600;color:var(--mid)}
@@ -260,7 +261,8 @@ a{color:inherit}
   .how-grid{grid-template-columns:1fr}
   .how-item{border-right:0;border-bottom:1.5px solid var(--hair);padding:18px 0}
   .how-item:last-child{border-bottom:0}
-  .modal-card{grid-template-columns:1fr;max-height:92vh}
+  .modal-card{grid-template-columns:1fr;max-height:92vh;padding-top:58px}
+  .modal-side{padding-top:0}
   .modal-side .stack{flex-direction:row;flex-wrap:wrap}
   .modal-side .btn{width:auto;flex:1}
 }
