@@ -167,6 +167,7 @@ chaogang/
 - **鱼丸的日常（原创角色线，61 秒）**：[EP.01 当亲戚问我“怎么又胖了”，鱼丸打开了嘴替训练器](https://www.bilibili.com/video/BV1tP2MzvEE2)（原创角色「鱼丸」；AI 生成插画与配音）
 - **鱼丸的日常 EP.02（66 秒）**：[鱼丸的年终总结：我吃了487顿火锅，AI说这叫消费升级](https://www.bilibili.com/video/BV1hk2gz7EGJ)（全对话无旁白；AI 生成插画与配音）
 - **鱼丸的农学课 01（2 分 15 秒）**：[叶子到底在吃什么？光合作用的两顿“饭”](https://www.bilibili.com/video/BV1g62gzUErF)（通用农学通识 · 植物生理学；机制图为代码绘制）
+- **鱼丸的农学课 02（2 分 34 秒）**：[玉米为啥大太阳底下还这么能打？C4 途径与光呼吸](https://www.bilibili.com/video/BV1pZ2gzTErp)（通用农学通识 · 植物生理学；机制图为代码绘制）
 - **长文复盘**：[一小时做了个“嘴替训练器”：把 AI 味做成一个可以玩的小游戏](https://www.bilibili.com/read/cv54615217)
 
 ## 接下来（Roadmap）
