@@ -164,6 +164,7 @@ chaogang/
 - **AI 演绎小剧场（60 秒）**：[E01 收到](https://www.bilibili.com/video/BV1Cj1fzvExM) · [E02 新年祝福](https://www.bilibili.com/video/BV1va1fzsEvX) · [E03 下次一定](https://www.bilibili.com/video/BV1rH1fzwEGi) · [E04 过年话术](https://www.bilibili.com/video/BV1q11ZzRE4z) · [E05 最优年夜饭](https://www.bilibili.com/video/BV15u1ZzHECV)
 - **系统审计报告 · 科普（46 秒）**：[B01 为什么 AI 总爱说“不是……而是……”？](https://www.bilibili.com/video/BV1eu1ZzHEZH) · [B02 记得 ≠ 认识](https://www.bilibili.com/video/BV15u1ZzHECC) · [B03 接不住“怎么瘦了”](https://www.bilibili.com/video/BV15u1ZzHETN)
 - **开发日志（46 秒）**：[C01 我做了一个“嘴替训练器”，然后被我妈问住了](https://www.bilibili.com/video/BV1nd1ozcEr9)
+- **鱼丸的日常（原创角色线，61 秒）**：[EP.01 当亲戚问我“怎么又胖了”，鱼丸打开了嘴替训练器](https://www.bilibili.com/video/BV1tP2MzvEE2)（原创角色「鱼丸」；AI 生成插画与配音）
 - **长文复盘**：[一小时做了个“嘴替训练器”：把 AI 味做成一个可以玩的小游戏](https://www.bilibili.com/read/cv54615217)
 
 ## 接下来（Roadmap）
