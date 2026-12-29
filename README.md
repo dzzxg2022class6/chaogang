@@ -169,6 +169,7 @@ chaogang/
 - **鱼丸的农学课 01（2 分 15 秒）**：[叶子到底在吃什么？光合作用的两顿“饭”](https://www.bilibili.com/video/BV1g62gzUErF)（通用农学通识 · 植物生理学；机制图为代码绘制）
 - **鱼丸的农学课 02（2 分 34 秒）**：[玉米为啥大太阳底下还这么能打？C4 途径与光呼吸](https://www.bilibili.com/video/BV1pZ2gzTErp)（通用农学通识 · 植物生理学；机制图为代码绘制）
 - **鱼丸的农学课 03（2 分 38 秒）**：[同样的肥，为什么隔壁的土“漏肥”？土壤胶体与 CEC](https://www.bilibili.com/video/BV1KQ2gz3EP3)（通用农学通识 · 土壤肥料学；机制图为代码绘制）
+- **鱼丸讲科普 01（3 分 08 秒）**：[太阳能装进锅里吗？可控核聚变，1 亿℃ 烧 1066 秒之后呢](https://www.bilibili.com/video/BV1x32gzBEyS)（科技前沿科普；机制图为代码绘制）
 - **长文复盘**：[一小时做了个“嘴替训练器”：把 AI 味做成一个可以玩的小游戏](https://www.bilibili.com/read/cv54615217)
 
 ## 接下来（Roadmap）
