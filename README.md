@@ -159,10 +159,10 @@ chaogang/
 - B 站动态/评论区/简介把观众引到在线试玩；
 - 后续会围绕 app 的“嘴替”设定做 30–45 秒的**轻科普 / 开发日志**短视频，形成「短片 → 应用 → 更短的片子 → 更多短片」的循环。
 
-围绕“AI 优化了全世界，除了我妈”，账号已上线 **9 支短片**（2026-12-28；画面均由代码逐帧绘制、AI 配音、原创程序合成配乐，已声明「含AI生成内容」）：
+围绕“AI 优化了全世界，除了我妈”，账号已上线 **16 支短片**（截至 2026-12-30；其中旧 B01–B03 已设为仅自己可见留档，公开可见 13 支；画面均由代码逐帧绘制、AI 配音、原创程序合成配乐，已声明「含AI生成内容」）：
 
 - **AI 演绎小剧场（60 秒）**：[E01 收到](https://www.bilibili.com/video/BV1Cj1fzvExM) · [E02 新年祝福](https://www.bilibili.com/video/BV1va1fzsEvX) · [E03 下次一定](https://www.bilibili.com/video/BV1rH1fzwEGi) · [E04 过年话术](https://www.bilibili.com/video/BV1q11ZzRE4z) · [E05 最优年夜饭](https://www.bilibili.com/video/BV15u1ZzHECV)
-- **系统审计报告 · 科普（46 秒）**：[B01 为什么 AI 总爱说“不是……而是……”？](https://www.bilibili.com/video/BV1eu1ZzHEZH) · [B02 记得 ≠ 认识](https://www.bilibili.com/video/BV15u1ZzHECC) · [B03 接不住“怎么瘦了”](https://www.bilibili.com/video/BV15u1ZzHETN)
+- **系统审计报告（46 秒，旧风格，已设为仅自己可见留档）**：B01 为什么 AI 总爱说“不是……而是……”？ · B02 记得 ≠ 认识 · B03 接不住“怎么瘦了”——保留档案，不再新增旧风格讲解。
 - **开发日志（46 秒）**：[C01 我做了一个“嘴替训练器”，然后被我妈问住了](https://www.bilibili.com/video/BV1nd1ozcEr9)
 - **鱼丸的日常（原创角色线，61 秒）**：[EP.01 当亲戚问我“怎么又胖了”，鱼丸打开了嘴替训练器](https://www.bilibili.com/video/BV1tP2MzvEE2)（原创角色「鱼丸」；AI 生成插画与配音）
 - **鱼丸的日常 EP.02（66 秒）**：[鱼丸的年终总结：我吃了487顿火锅，AI说这叫消费升级](https://www.bilibili.com/video/BV1hk2gz7EGJ)（全对话无旁白；AI 生成插画与配音）
@@ -170,6 +170,7 @@ chaogang/
 - **鱼丸的农学课 02（2 分 34 秒）**：[玉米为啥大太阳底下还这么能打？C4 途径与光呼吸](https://www.bilibili.com/video/BV1pZ2gzTErp)（通用农学通识 · 植物生理学；机制图为代码绘制）
 - **鱼丸的农学课 03（2 分 38 秒）**：[同样的肥，为什么隔壁的土“漏肥”？土壤胶体与 CEC](https://www.bilibili.com/video/BV1KQ2gz3EP3)（通用农学通识 · 土壤肥料学；机制图为代码绘制）
 - **鱼丸讲科普 01（3 分 08 秒）**：[太阳能装进锅里吗？可控核聚变，1 亿℃ 烧 1066 秒之后呢](https://www.bilibili.com/video/BV1x32gzBEyS)（科技前沿科普；机制图为代码绘制）
+- **鱼丸讲科普 02（2 分 30 秒）**：[为什么跑得越快，时间越慢？狭义相对论，光速不变与时间膨胀](https://www.bilibili.com/video/BV1t322z5EGn)（科技前沿科普；机制图为代码绘制）
 - **长文复盘**：[一小时做了个“嘴替训练器”：把 AI 味做成一个可以玩的小游戏](https://www.bilibili.com/read/cv54615217)
 
 ## 接下来（Roadmap）
